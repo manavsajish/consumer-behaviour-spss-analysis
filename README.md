@@ -30,4 +30,4 @@ consumer-behaviour-spss-analysis/
 ├── poster/               # High-resolution research poster presented at STAR Summit
 ├── docs/                 # Survey instrument / codebook & hypothesis summary
 ├── results/              # Exported SPSS statistical output tables (anonymized)
-└── README.md             # Study overview, methodology & key takeaways
+└── README.md             # Study overview, methodology & key takeaways.
